@@ -17,15 +17,6 @@ Software Engineer focused on backend infrastructure, distributed systems, and re
 
 <hr>
 
-<img src="https://thefortunetree.in/wp-content/uploads/2024/03/LOGO-FINAL-300x300.jpg" width="80px" alt="The Fortune Tree Company"/>
-
-### Software Engineer (May 2024 – Jul 2024)
-
-- Built full-stack client portfolio dashboard using React, Flask, and DynamoDB for real-time visualization of **500+ client portfolios**
-- Engineered real-time stock monitoring feature using yfinance, processing market data for **1,000+ stocks daily**
-
-<hr>
-
 <img src="https://logowik.com/content/uploads/images/359_nec.jpg" width="100px" alt="NEC"/>
 
 ### Software Developer — Associate (Oct 2022 – May 2024)
